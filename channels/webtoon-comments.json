@@ -1,10 +1,14 @@
 {
-  "build": 11,
-  "version": "3.4-beta",
-  "tag": "webtoon-comments-v3.4-beta",
-  "pc": "https://github.com/kimjerky/app-releases/releases/download/webtoon-comments-v3.4-beta/WebtoonCommentAlert-PC.exe",
-  "android": "https://github.com/kimjerky/app-releases/releases/download/webtoon-comments-v3.4-beta/WebtoonCommentAlert-Android.apk",
-  "pcSha256": "7f8b56031a98e8022785e5479669a264937bd3532a9904b2a55e4622cd57d933",
-  "androidSha256": "069467ecfeee0176bb1849ace102caceee92223ac73047d87582e444da21e913",
-  "notes": "Android: 처음 PC에 연결할 때 ① ntfy 설치 → ② 한 번 실행 → ③ PC QR 스캔 순서로 안내합니다. 설치·앱 열기 버튼을 추가했습니다. ntfy가 없으면 QR 스캔 전 설치부터 안내하고, 휴대폰 단독 사용에는 필요 없다고 표시합니다. PC는 버전 정보만 갱신했습니다."
+  "build": 12,
+  "version": "4.0-beta",
+  "tag": "webtoon-comments-v4.0-beta",
+  "pc": "https://github.com/kimjerky/app-releases/releases/download/webtoon-comments-v4.0-beta/WebtoonCommentAlert-PC.exe",
+  "android": "https://github.com/kimjerky/app-releases/releases/download/webtoon-comments-v4.0-beta/WebtoonCommentAlert-Android.apk",
+  "pcSha256": "c757ad953e39b1d881b7e64017cf8f46ee1183b6a72b53c0008355747ab943a7",
+  "androidSha256": "6b32de5c06b9dd470b7a865b3a706f180cb47b490065103505c21edad70bffa4",
+  "notes": "PC: 새 미확인 댓글을 최신순 맨 위로 표시합니다. 작은 항상 위 응원 창을 추가했습니다. 디졸브·전광판·카드 모드, 랜덤 재생, 일시정지, 글자 크기·불투명도·표시 시간 조절을 지원합니다. 원하는 댓글을 응원에 담거나 재생에서 제외할 수 있습니다. 새 댓글이 없을 때 읽던 위치와 확인 완료 탭은 유지합니다. Android는 버전과 업데이트 확인만 갱신했습니다. 응원 창 제목줄 없이 댓글 영역을 드래그해 이동하고 작은 ◢ 손잡이로 크기를 바꿉니다.",
+  "androidBuild": 12,
+  "pcBuild": 12,
+  "pcVersion": "4.0-beta",
+  "androidVersion": "4.0-beta"
 }

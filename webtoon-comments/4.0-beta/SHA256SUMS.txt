@@ -1,0 +1,2 @@
+c757ad953e39b1d881b7e64017cf8f46ee1183b6a72b53c0008355747ab943a7  WebtoonCommentAlert-PC.exe
+6b32de5c06b9dd470b7a865b3a706f180cb47b490065103505c21edad70bffa4  WebtoonCommentAlert-Android.apk

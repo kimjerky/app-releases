@@ -2,7 +2,7 @@
 
 만든 사람 · **김저키**
 
-[PC 다운로드](https://github.com/kimjerky/app-releases/releases/download/webtoon-comments-v3.4-beta/WebtoonCommentAlert-PC.exe) · [Android APK 다운로드](https://github.com/kimjerky/app-releases/releases/download/webtoon-comments-v3.4-beta/WebtoonCommentAlert-Android.apk) · [배포 내용](https://github.com/kimjerky/app-releases/releases/tag/webtoon-comments-v3.4-beta)
+[PC 다운로드](https://github.com/kimjerky/app-releases/releases/download/webtoon-comments-v4.0-beta/WebtoonCommentAlert-PC.exe) · [Android APK 다운로드](https://github.com/kimjerky/app-releases/releases/download/webtoon-comments-v4.0-beta/WebtoonCommentAlert-Android.apk) · [배포 내용](https://github.com/kimjerky/app-releases/releases/tag/webtoon-comments-v4.0-beta)
 
 압축 파일 없이 기기에 맞는 파일만 받으세요. Windows PC와 Android 8 이상을 지원합니다. 개인이 만든 베타 프로그램이며 네이버 공식 앱이 아닙니다.
 
@@ -44,3 +44,19 @@ Android는 기존 앱을 삭제하지 말고 새 APK를 덮어 설치하세요. 
 ## 3.4 변경 내용
 
 휴대폰의 설정 → PC 연결에서 ① ntfy 설치 → ② ntfy 한 번 실행 → ③ PC QR 스캔 순서로 안내합니다. 설치와 앱 열기 버튼을 바로 사용할 수 있습니다. 처음 작품을 PC QR로 설정할 때도 같은 안내가 열립니다. 휴대폰 단독 사용에는 ntfy가 필요하지 않습니다.
+
+## 4.0 · PC 댓글로 응원받기
+
+새 미확인 댓글을 받으면 최신순 맨 위로 이동합니다. 확인 완료 탭을 읽는 중에는 그 탭을 유지합니다. 새 댓글이 없는 확인에서는 읽던 위치를 유지합니다.
+
+오른쪽 **♡ 댓글로 응원받기** 또는 트레이 메뉴에서 약 330×134 크기의 항상 위 창을 엽니다. 제목줄은 표시하지 않습니다. 댓글 부분을 끌어 옮기고 아래 ◢ 손잡이를 끌어 크기를 바꿀 수 있습니다. 작업 포커스를 반복해서 가져오거나 소리를 내지 않습니다.
+
+- **디졸브**: 댓글이 서서히 바뀝니다.
+- **전광판**: 댓글이 옆으로 흐릅니다.
+- **카드**: 움직임 없이 주기적으로 바뀝니다.
+
+작은 창의 설정에서 글자 크기·표시 시간·불투명도를 조절합니다. Ⅱ로 멈추고 ‘다음’으로 넘깁니다. 마우스를 댓글 위에 올리면 잠시 멈춥니다. 긴 댓글은 카드·디졸브에서 여러 장으로 나눠 모두 보여줍니다.
+
+기본 재생 대상은 이 작품의 저장된 모든 댓글입니다. 마음에 드는 댓글을 선택하고 **♡ 응원에 담기**를 누른 뒤 창 설정의 **담아 둔 응원 댓글만 재생**을 켜면 고른 댓글만 무작위로 재생합니다. **이 댓글은 응원에서 제외**로 재생 대상에서 뺄 수 있습니다. 원본 댓글과 확인 완료 상태는 바꾸지 않습니다. 응원 창을 닫아도 댓글 알림은 계속 동작합니다.
+
+PC는 트레이에서 기존 앱을 종료한 뒤 4.0 실행 파일을 여세요. Android의 댓글 화면 기능은 그대로이며 버전 정보와 기기별 업데이트 확인만 갱신했습니다.
