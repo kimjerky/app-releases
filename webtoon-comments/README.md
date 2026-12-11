@@ -2,7 +2,7 @@
 
 만든 사람 · **김저키**
 
-[PC 다운로드](https://github.com/kimjerky/app-releases/releases/download/webtoon-comments-v4.0-beta/WebtoonCommentAlert-PC.exe) · [Android APK 다운로드](https://github.com/kimjerky/app-releases/releases/download/webtoon-comments-v4.0-beta/WebtoonCommentAlert-Android.apk) · [배포 내용](https://github.com/kimjerky/app-releases/releases/tag/webtoon-comments-v4.0-beta)
+[PC 다운로드](https://github.com/kimjerky/app-releases/releases/download/webtoon-comments-v4.0.1-beta/WebtoonCommentAlert-PC.exe) · [Android APK 다운로드](https://github.com/kimjerky/app-releases/releases/download/webtoon-comments-v4.0.1-beta/WebtoonCommentAlert-Android.apk) · [배포 내용](https://github.com/kimjerky/app-releases/releases/tag/webtoon-comments-v4.0.1-beta)
 
 압축 파일 없이 기기에 맞는 파일만 받으세요. Windows PC와 Android 8 이상을 지원합니다. 개인이 만든 베타 프로그램이며 네이버 공식 앱이 아닙니다.
 
@@ -60,3 +60,7 @@ Android는 기존 앱을 삭제하지 말고 새 APK를 덮어 설치하세요. 
 기본 재생 대상은 이 작품의 저장된 모든 댓글입니다. 마음에 드는 댓글을 선택하고 **♡ 응원에 담기**를 누른 뒤 창 설정의 **담아 둔 응원 댓글만 재생**을 켜면 고른 댓글만 무작위로 재생합니다. **이 댓글은 응원에서 제외**로 재생 대상에서 뺄 수 있습니다. 원본 댓글과 확인 완료 상태는 바꾸지 않습니다. 응원 창을 닫아도 댓글 알림은 계속 동작합니다.
 
 PC는 트레이에서 기존 앱을 종료한 뒤 4.0 실행 파일을 여세요. Android의 댓글 화면 기능은 그대로이며 버전 정보와 기기별 업데이트 확인만 갱신했습니다.
+
+## 4.0.1 · 응원 창 크기 조절
+
+제목줄 없이 창 가장자리와 네 모서리를 드래그하여 크기를 바꿀 수 있습니다. 가장자리에서 포인터 모양이 바뀝니다. 댓글 안쪽은 창 이동, 테두리는 크기 조절로 구분됩니다. 아래 ◢ 손잡이도 그대로 사용할 수 있습니다. 설정 → 창 크기에서 280×130 / 360×170 / 460×230 크기를 고를 수도 있습니다. 창을 닫으면 크기를 기억합니다. Android 파일은 4.0을 유지합니다.
